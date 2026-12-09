@@ -16,6 +16,7 @@ My research lies at the intersection of optimization, data analytics, and transp
 
 
 ## Selected Published Work
+- [Certified Cost Optimization for Cloud-Edge Traffic Engineering under 95th-Percentile Billing]() with  Wen. Yin. **Infocom (2026)** 
 - [A Machine Learning Approach for Solution Space Reduction in Aircraft Disruption Recovery](https://www.sciencedirect.com/science/article/pii/S0377221724008944?via%3Dihub) with N. Rashedi, N. Sankey,V. Vaze **European Journal of Operational Research （2025）**
 {: .small}
 - [Transit planning optimization under ride-hailing competition and traffic congestion](https://pubsonline.informs.org/doi/abs/10.1287/trsc.2021.1068) with  V. Vaze, and A. Jacquillat. **Transportation Science (2021)** 
