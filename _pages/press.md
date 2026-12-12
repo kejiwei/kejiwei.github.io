@@ -3,6 +3,8 @@ title: "Research Impact & Media Coverage"
 permalink: /press/
 author_profile: true
 ---
+
+- [Announcement: Our School’s Intelligent Teaching Assistant Project Awarded First Prize in the "AI + Teaching" Competition](https://mp.weixin.qq.com/s/Dag9V0TioybHm8gnPpuJbA?scene=1&click_id=519392359) on Our school’s intelligent teaching assistant project, built for the Discrete Mathematics course and guided by Associate Professor Keji Wei, won first prize in the "AI + Teaching" track at the 2026 "AI + Education" Innovation and Application Skills Competition. **Tongji SEM, Dec 2026**.
 - [Dartmouth Engineering Study Shows Machine Learning Can Help Airlines Recover Faster After Disruptions](https://engineering.dartmouth.edu/news/study-shows-machine-learning-can-help-airlines-recover-faster-after-disruptions) on how to apply machine learning tools can save precious time—and therefore money—in the decision-making process for aircraft scheduling recovery. **Dartmouth College, Dec 2024**.
 - [Flying In The Face of Danger
 Keji Wei Th'19 is re-designing the technology of Airline travel](https://engineering.dartmouth.edu/news/flying-in-the-face-of-danger) on my personal avation journey in acedmeia and industry. **Dartmouth Engineering Magazine, Summer 2021**.
